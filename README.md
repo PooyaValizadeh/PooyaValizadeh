@@ -38,7 +38,7 @@
 
 ###
 
-<p align="left">Data Scientist with a strong foundation in Python and extensive experience in Machine Learning.</p>
+<p align="left">Data Science student with foundation in Python and experience in Machine Learning.</p>
 
 ###
 ###
