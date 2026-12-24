@@ -10,16 +10,15 @@
 
 #### | CORE COMPETENCIES
 
-- Machine Learning  
-- Deep Learning  
+- Machine Learning   
 - Neural Networks & Model Development  
 
 </td>
 <td width="50%" valign="top">
 
-#### | ADDITIONAL EXPERTISE
+#### | Achivments
  
-- Model Deployment
+- coming soon...
 
 </td>
 </tr>
