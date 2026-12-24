@@ -37,12 +37,12 @@
 
 ###
 
-<p align="left">Data Science student with foundation in Python and experience in Machine Learning.</p>
+<p align="left">student with foundation in Python and experience in Machine Learning.</p>
 
 ###
 ###
 
-<h4 align="left">GitHub Activity :</h3>
+<h4 align="left">Activity :</h3>
 
 ###
 
